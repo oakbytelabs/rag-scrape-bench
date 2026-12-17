@@ -1,0 +1,137 @@
+# 4-tier neutral benchmark target set.
+# Every target uses public, login-free category/reference pages to avoid single-SKU 404 drift,
+# and carries strict deterministic checks to catch fake HTTP 200s and soft blocks.
+targets:
+  # ---- tier 1: static documents (1x baseline) -------------------------------
+  - id: static_python_json
+    url: https://docs.python.org/3/library/json.html
+    tier: tier_1_static
+    requires_js: false
+    requires_antibot: false
+    min_text_chars: 2000
+    must_contain_any: ["JSON encoder and decoder", "json.dumps", "json.loads"]
+    must_not_contain: ["enable javascript", "Access Denied"]
+
+  - id: static_wikipedia_scraping
+    url: https://en.wikipedia.org/wiki/Web_scraping
+    tier: tier_1_static
+    requires_js: false
+    requires_antibot: false
+    min_text_chars: 2000
+    must_contain_any: ["Web scraping", "data extraction", "screen scraping"]
+    must_not_contain: ["enable javascript", "Access Denied"]
+
+  - id: static_mdn_http
+    url: https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview
+    tier: tier_1_static
+    requires_js: false
+    requires_antibot: false
+    min_text_chars: 1500
+    must_contain_any: ["HTTP", "client-server protocol", "request"]
+    must_not_contain: ["enable javascript", "Access Denied"]
+
+  # ---- tier 2: JS-rendered SPA (neutral, no anti-bot) -----------------------
+  - id: js_scrapethissite_ajax
+    url: https://www.scrapethissite.com/pages/ajax-javascript/
+    tier: tier_2_js_spa
+    requires_js: true
+    requires_antibot: false
+    min_text_chars: 400
+    must_contain_any: ["Oscar Winning Films", "Best Picture", "AJAX"]
+    must_not_contain: ["Access Denied"]
+
+  - id: js_webscraper_more
+    url: https://webscraper.io/test-sites/e-commerce/more/computers/laptops
+    tier: tier_2_js_spa
+    requires_js: true
+    requires_antibot: false
+    min_text_chars: 400
+    must_contain_any: ["Asus", "Lenovo", "Acer", "Laptops"]
+    must_not_contain: ["Access Denied"]
+
+  - id: js_webscraper_ajax
+    url: https://webscraper.io/test-sites/e-commerce/ajax/computers/laptops
+    tier: tier_2_js_spa
+    requires_js: true
+    requires_antibot: false
+    min_text_chars: 400
+    must_contain_any: ["Asus VivoBook", "Prestigio SmartBook", "ThinkPad"]
+    must_not_contain: ["Access Denied"]
+
+  # ---- tier 3: Cloudflare / heavy anti-bot public directories ---------------
+  - id: cf_g2_scraping
+    url: https://www.g2.com/categories/web-scraping
+    tier: tier_3_cloudflare
+    requires_js: true
+    requires_antibot: true
+    min_text_chars: 1500
+    must_contain_any: ["Web Scraping", "Reviews", "Compare", "Pricing"]
+    must_not_contain:
+      - "Just a moment"
+      - "Verify you are human"
+      - "Attention Required"
+      - "Please enable JS and disable any ad blocker"
+
+  - id: cf_capterra_scraping
+    url: https://www.capterra.com/web-scraping-software/
+    tier: tier_3_cloudflare
+    requires_js: true
+    requires_antibot: true
+    min_text_chars: 1500
+    must_contain_any: ["Web Scraping", "Reviews", "Filter", "Software"]
+    must_not_contain:
+      - "Just a moment"
+      - "Verify you are human"
+      - "Attention Required"
+      - "Access Denied"
+
+  - id: cf_indeed_jobs
+    url: https://www.indeed.com/jobs?q=software+engineer&l=United+States
+    tier: tier_3_cloudflare
+    requires_js: true
+    requires_antibot: true
+    min_text_chars: 1500
+    must_contain_any: ["Software Engineer", "Full-time", "Apply", "Salary"]
+    must_not_contain:
+      - "Just a moment"
+      - "Additional Verification Required"
+      - "Verify you are human"
+      - "Attention Required"
+
+  # ---- tier 4: production e-commerce (triggers tiered domain billing) -------
+  - id: shop_amazon_bestsellers
+    url: https://www.amazon.com/Best-Sellers-Electronics/zgbs/electronics
+    tier: tier_4_ecommerce
+    requires_js: true
+    requires_antibot: true
+    min_text_chars: 1500
+    must_contain_any: ["Best Sellers in Electronics", "out of 5 stars", "$"]
+    must_not_contain:
+      - "Enter the characters you see below"
+      - "Sorry, we just need to make sure you're not a robot"
+      - "Type the characters you see in this image"
+
+  - id: shop_walmart_electronics
+    url: https://www.walmart.com/browse/electronics/3944
+    tier: tier_4_ecommerce
+    requires_js: true
+    requires_antibot: true
+    min_text_chars: 1500
+    must_contain_any: ["Electronics", "Add to cart", "Pickup", "Delivery"]
+    must_not_contain:
+      - "Robot or human"
+      - "Verify your identity"
+      - "Activate and hold the button"
+      - "Access Denied"
+
+  - id: shop_target_electronics
+    url: https://www.target.com/c/electronics/-/N-5xtg6
+    tier: tier_4_ecommerce
+    requires_js: true
+    requires_antibot: true
+    min_text_chars: 1500
+    must_contain_any: ["Electronics", "Target", "Shop", "Deals"]
+    must_not_contain:
+      - "Access Denied"
+      - "Something went wrong"
+      - "Verify you are human"

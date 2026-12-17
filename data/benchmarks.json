@@ -1,0 +1,599 @@
+{
+  "generated_at": "2026-12-17T07:31:09.831933+00:00",
+  "pricing_snapshot_date": "2026-12-17",
+  "source": "real",
+  "contains_mock_data": false,
+  "total_records": 48,
+  "vendors": {
+    "apify": {
+      "reference_plan": "Starter ($19+ Pay-as-you-go / $0.30 per CU)",
+      "usd_per_credit": 1.0,
+      "billing_unit": "usd",
+      "tiers": {
+        "tier_1_static": {
+          "basic": {
+            "total_attempts": 3,
+            "valid_count": 3,
+            "http_200_rate": 1.0,
+            "valid_success_rate": 1.0,
+            "fake_200_rate": 0.0,
+            "billable_failure_rate": 0.0,
+            "avg_credits_per_attempt": null,
+            "total_billed_usd": 0.006444448473665449,
+            "effective_cost_per_1k_valid_usd": 2.1481494912218166,
+            "p50_latency_ms": 7514.51783394441,
+            "p95_latency_ms": 10839.844695944339,
+            "avg_clean_text_chars": 35191.333333333336,
+            "avg_html_to_text_ratio": 0.9871310047776481
+          }
+        },
+        "tier_2_js_spa": {
+          "js_render": {
+            "total_attempts": 3,
+            "valid_count": 2,
+            "http_200_rate": 1.0,
+            "valid_success_rate": 0.6666666666666666,
+            "fake_200_rate": 0.3333333333333333,
+            "billable_failure_rate": 0.3333333333333333,
+            "avg_credits_per_attempt": null,
+            "total_billed_usd": 0.017850850487371287,
+            "effective_cost_per_1k_valid_usd": 8.925425243685643,
+            "p50_latency_ms": 17687.919625081122,
+            "p95_latency_ms": 19177.168825780973,
+            "avg_clean_text_chars": 1857.0,
+            "avg_html_to_text_ratio": 0.9841017488076311
+          }
+        },
+        "tier_3_cloudflare": {
+          "stealth_js": {
+            "total_attempts": 3,
+            "valid_count": 0,
+            "http_200_rate": 0.0,
+            "valid_success_rate": 0.0,
+            "fake_200_rate": 0.0,
+            "billable_failure_rate": 1.0,
+            "avg_credits_per_attempt": null,
+            "total_billed_usd": 0.09122488358499937,
+            "effective_cost_per_1k_valid_usd": null,
+            "p50_latency_ms": 89174.30654168129,
+            "p95_latency_ms": 101964.28904109634,
+            "avg_clean_text_chars": null,
+            "avg_html_to_text_ratio": null
+          }
+        },
+        "tier_4_ecommerce": {
+          "stealth_js": {
+            "total_attempts": 3,
+            "valid_count": 1,
+            "http_200_rate": 1.0,
+            "valid_success_rate": 0.3333333333333333,
+            "fake_200_rate": 0.6666666666666666,
+            "billable_failure_rate": 0.6666666666666666,
+            "avg_credits_per_attempt": null,
+            "total_billed_usd": 0.025091684927274788,
+            "effective_cost_per_1k_valid_usd": 25.091684927274787,
+            "p50_latency_ms": 37740.46741705388,
+            "p95_latency_ms": 52832.147416519,
+            "avg_clean_text_chars": 93834.0,
+            "avg_html_to_text_ratio": 0.9853717958142123
+          }
+        }
+      }
+    },
+    "firecrawl": {
+      "reference_plan": "Standard ($99 / 100,000 credits)",
+      "usd_per_credit": 0.00099,
+      "billing_unit": "credit",
+      "tiers": {
+        "tier_1_static": {
+          "basic": {
+            "total_attempts": 3,
+            "valid_count": 3,
+            "http_200_rate": 1.0,
+            "valid_success_rate": 1.0,
+            "fake_200_rate": 0.0,
+            "billable_failure_rate": 0.0,
+            "avg_credits_per_attempt": 1.0,
+            "total_billed_usd": 0.00297,
+            "effective_cost_per_1k_valid_usd": 0.99,
+            "p50_latency_ms": 10625.787165947258,
+            "p95_latency_ms": 22149.375541508198,
+            "avg_clean_text_chars": 39064.666666666664,
+            "avg_html_to_text_ratio": 0.9909139915736458
+          }
+        },
+        "tier_2_js_spa": {
+          "js_render": {
+            "total_attempts": 3,
+            "valid_count": 3,
+            "http_200_rate": 1.0,
+            "valid_success_rate": 1.0,
+            "fake_200_rate": 0.0,
+            "billable_failure_rate": 0.0,
+            "avg_credits_per_attempt": 1.0,
+            "total_billed_usd": 0.00297,
+            "effective_cost_per_1k_valid_usd": 0.99,
+            "p50_latency_ms": 3190.0736670941114,
+            "p95_latency_ms": 5998.203341523185,
+            "avg_clean_text_chars": 1617.3333333333333,
+            "avg_html_to_text_ratio": 0.9844637193002278
+          }
+        },
+        "tier_3_cloudflare": {
+          "stealth_js": {
+            "total_attempts": 3,
+            "valid_count": 2,
+            "http_200_rate": 0.6666666666666666,
+            "valid_success_rate": 0.6666666666666666,
+            "fake_200_rate": 0.0,
+            "billable_failure_rate": 0.3333333333333333,
+            "avg_credits_per_attempt": 1.0,
+            "total_billed_usd": 0.00297,
+            "effective_cost_per_1k_valid_usd": 1.485,
+            "p50_latency_ms": 8543.8128747046,
+            "p95_latency_ms": 19124.10941272974,
+            "avg_clean_text_chars": 28743.0,
+            "avg_html_to_text_ratio": 0.932317555265747
+          }
+        },
+        "tier_4_ecommerce": {
+          "stealth_js": {
+            "total_attempts": 3,
+            "valid_count": 2,
+            "http_200_rate": 1.0,
+            "valid_success_rate": 0.6666666666666666,
+            "fake_200_rate": 0.3333333333333333,
+            "billable_failure_rate": 0.3333333333333333,
+            "avg_credits_per_attempt": 1.0,
+            "total_billed_usd": 0.00297,
+            "effective_cost_per_1k_valid_usd": 1.485,
+            "p50_latency_ms": 5380.329666193575,
+            "p95_latency_ms": 16074.348066933451,
+            "avg_clean_text_chars": 56380.0,
+            "avg_html_to_text_ratio": 0.9654883038189219
+          }
+        }
+      }
+    },
+    "scraperapi": {
+      "reference_plan": "Business ($299 / 3,000,000 credits)",
+      "usd_per_credit": 9.967e-05,
+      "billing_unit": "credit",
+      "tiers": {
+        "tier_1_static": {
+          "basic": {
+            "total_attempts": 3,
+            "valid_count": 3,
+            "http_200_rate": 1.0,
+            "valid_success_rate": 1.0,
+            "fake_200_rate": 0.0,
+            "billable_failure_rate": 0.0,
+            "avg_credits_per_attempt": 4.0,
+            "total_billed_usd": 0.0011960400000000002,
+            "effective_cost_per_1k_valid_usd": 0.39868000000000003,
+            "p50_latency_ms": 2839.371125213802,
+            "p95_latency_ms": 4576.923237973824,
+            "avg_clean_text_chars": 27512.666666666668,
+            "avg_html_to_text_ratio": 0.1549971513349351
+          }
+        },
+        "tier_2_js_spa": {
+          "js_render": {
+            "total_attempts": 3,
+            "valid_count": 3,
+            "http_200_rate": 1.0,
+            "valid_success_rate": 1.0,
+            "fake_200_rate": 0.0,
+            "billable_failure_rate": 0.0,
+            "avg_credits_per_attempt": 10.0,
+            "total_billed_usd": 0.0029901000000000003,
+            "effective_cost_per_1k_valid_usd": 0.9967000000000001,
+            "p50_latency_ms": 16454.72712488845,
+            "p95_latency_ms": 39034.613187843934,
+            "avg_clean_text_chars": 1548.6666666666667,
+            "avg_html_to_text_ratio": 0.026968174792222604
+          }
+        },
+        "tier_3_cloudflare": {
+          "stealth_js": {
+            "total_attempts": 3,
+            "valid_count": 2,
+            "http_200_rate": 0.6666666666666666,
+            "valid_success_rate": 0.6666666666666666,
+            "fake_200_rate": 0.0,
+            "billable_failure_rate": 0.3333333333333333,
+            "avg_credits_per_attempt": 30.0,
+            "total_billed_usd": 0.0089703,
+            "effective_cost_per_1k_valid_usd": 4.48515,
+            "p50_latency_ms": 44964.01799982414,
+            "p95_latency_ms": 55285.17337446101,
+            "avg_clean_text_chars": 14703.0,
+            "avg_html_to_text_ratio": 0.017061553023821306
+          }
+        },
+        "tier_4_ecommerce": {
+          "stealth_js": {
+            "total_attempts": 3,
+            "valid_count": 2,
+            "http_200_rate": 0.6666666666666666,
+            "valid_success_rate": 0.6666666666666666,
+            "fake_200_rate": 0.0,
+            "billable_failure_rate": 0.0,
+            "avg_credits_per_attempt": 22.5,
+            "total_billed_usd": 0.00448515,
+            "effective_cost_per_1k_valid_usd": 2.242575,
+            "p50_latency_ms": 51373.1692917645,
+            "p95_latency_ms": 55829.11999169737,
+            "avg_clean_text_chars": 6411.5,
+            "avg_html_to_text_ratio": 0.01450970317537398
+          }
+        }
+      }
+    },
+    "zenrows": {
+      "reference_plan": "Growth ($279 / 2,000,000 credits)",
+      "usd_per_credit": 0.0001395,
+      "billing_unit": "credit",
+      "tiers": {
+        "tier_1_static": {
+          "basic": {
+            "total_attempts": 3,
+            "valid_count": 3,
+            "http_200_rate": 1.0,
+            "valid_success_rate": 1.0,
+            "fake_200_rate": 0.0,
+            "billable_failure_rate": 0.0,
+            "avg_credits_per_attempt": 1.0,
+            "total_billed_usd": 0.00041850000000000004,
+            "effective_cost_per_1k_valid_usd": 0.1395,
+            "p50_latency_ms": 4584.04791681096,
+            "p95_latency_ms": 6841.971741849557,
+            "avg_clean_text_chars": 27512.666666666668,
+            "avg_html_to_text_ratio": 0.1550001832191457
+          }
+        },
+        "tier_2_js_spa": {
+          "js_render": {
+            "total_attempts": 3,
+            "valid_count": 3,
+            "http_200_rate": 1.0,
+            "valid_success_rate": 1.0,
+            "fake_200_rate": 0.0,
+            "billable_failure_rate": 0.0,
+            "avg_credits_per_attempt": 5.0,
+            "total_billed_usd": 0.0020924999999999997,
+            "effective_cost_per_1k_valid_usd": 0.6974999999999999,
+            "p50_latency_ms": 5288.50920824334,
+            "p95_latency_ms": 5293.020908022299,
+            "avg_clean_text_chars": 1381.0,
+            "avg_html_to_text_ratio": 0.02827506599221898
+          }
+        },
+        "tier_3_cloudflare": {
+          "stealth_js": {
+            "total_attempts": 3,
+            "valid_count": 1,
+            "http_200_rate": 0.3333333333333333,
+            "valid_success_rate": 0.3333333333333333,
+            "fake_200_rate": 0.0,
+            "billable_failure_rate": 0.3333333333333333,
+            "avg_credits_per_attempt": 25.0,
+            "total_billed_usd": 0.006975,
+            "effective_cost_per_1k_valid_usd": 6.9750000000000005,
+            "p50_latency_ms": 14902.225750032812,
+            "p95_latency_ms": 56697.37412473186,
+            "avg_clean_text_chars": 11839.0,
+            "avg_html_to_text_ratio": 0.01057610705639578
+          }
+        },
+        "tier_4_ecommerce": {
+          "stealth_js": {
+            "total_attempts": 3,
+            "valid_count": 3,
+            "http_200_rate": 1.0,
+            "valid_success_rate": 1.0,
+            "fake_200_rate": 0.0,
+            "billable_failure_rate": 0.0,
+            "avg_credits_per_attempt": 25.0,
+            "total_billed_usd": 0.0104625,
+            "effective_cost_per_1k_valid_usd": 3.4875,
+            "p50_latency_ms": 12569.274291861802,
+            "p95_latency_ms": 27067.474941909313,
+            "avg_clean_text_chars": 10902.0,
+            "avg_html_to_text_ratio": 0.012561673239040526
+          }
+        }
+      }
+    }
+  },
+  "groups": [
+    {
+      "vendor": "apify",
+      "tier": "tier_1_static",
+      "profile": "basic",
+      "total_attempts": 3,
+      "valid_count": 3,
+      "http_200_rate": 1.0,
+      "valid_success_rate": 1.0,
+      "fake_200_rate": 0.0,
+      "billable_failure_rate": 0.0,
+      "avg_credits_per_attempt": null,
+      "total_billed_usd": 0.006444448473665449,
+      "effective_cost_per_1k_valid_usd": 2.1481494912218166,
+      "p50_latency_ms": 7514.51783394441,
+      "p95_latency_ms": 10839.844695944339,
+      "avg_clean_text_chars": 35191.333333333336,
+      "avg_html_to_text_ratio": 0.9871310047776481
+    },
+    {
+      "vendor": "apify",
+      "tier": "tier_2_js_spa",
+      "profile": "js_render",
+      "total_attempts": 3,
+      "valid_count": 2,
+      "http_200_rate": 1.0,
+      "valid_success_rate": 0.6666666666666666,
+      "fake_200_rate": 0.3333333333333333,
+      "billable_failure_rate": 0.3333333333333333,
+      "avg_credits_per_attempt": null,
+      "total_billed_usd": 0.017850850487371287,
+      "effective_cost_per_1k_valid_usd": 8.925425243685643,
+      "p50_latency_ms": 17687.919625081122,
+      "p95_latency_ms": 19177.168825780973,
+      "avg_clean_text_chars": 1857.0,
+      "avg_html_to_text_ratio": 0.9841017488076311
+    },
+    {
+      "vendor": "apify",
+      "tier": "tier_3_cloudflare",
+      "profile": "stealth_js",
+      "total_attempts": 3,
+      "valid_count": 0,
+      "http_200_rate": 0.0,
+      "valid_success_rate": 0.0,
+      "fake_200_rate": 0.0,
+      "billable_failure_rate": 1.0,
+      "avg_credits_per_attempt": null,
+      "total_billed_usd": 0.09122488358499937,
+      "effective_cost_per_1k_valid_usd": null,
+      "p50_latency_ms": 89174.30654168129,
+      "p95_latency_ms": 101964.28904109634,
+      "avg_clean_text_chars": null,
+      "avg_html_to_text_ratio": null
+    },
+    {
+      "vendor": "apify",
+      "tier": "tier_4_ecommerce",
+      "profile": "stealth_js",
+      "total_attempts": 3,
+      "valid_count": 1,
+      "http_200_rate": 1.0,
+      "valid_success_rate": 0.3333333333333333,
+      "fake_200_rate": 0.6666666666666666,
+      "billable_failure_rate": 0.6666666666666666,
+      "avg_credits_per_attempt": null,
+      "total_billed_usd": 0.025091684927274788,
+      "effective_cost_per_1k_valid_usd": 25.091684927274787,
+      "p50_latency_ms": 37740.46741705388,
+      "p95_latency_ms": 52832.147416519,
+      "avg_clean_text_chars": 93834.0,
+      "avg_html_to_text_ratio": 0.9853717958142123
+    },
+    {
+      "vendor": "firecrawl",
+      "tier": "tier_1_static",
+      "profile": "basic",
+      "total_attempts": 3,
+      "valid_count": 3,
+      "http_200_rate": 1.0,
+      "valid_success_rate": 1.0,
+      "fake_200_rate": 0.0,
+      "billable_failure_rate": 0.0,
+      "avg_credits_per_attempt": 1.0,
+      "total_billed_usd": 0.00297,
+      "effective_cost_per_1k_valid_usd": 0.99,
+      "p50_latency_ms": 10625.787165947258,
+      "p95_latency_ms": 22149.375541508198,
+      "avg_clean_text_chars": 39064.666666666664,
+      "avg_html_to_text_ratio": 0.9909139915736458
+    },
+    {
+      "vendor": "firecrawl",
+      "tier": "tier_2_js_spa",
+      "profile": "js_render",
+      "total_attempts": 3,
+      "valid_count": 3,
+      "http_200_rate": 1.0,
+      "valid_success_rate": 1.0,
+      "fake_200_rate": 0.0,
+      "billable_failure_rate": 0.0,
+      "avg_credits_per_attempt": 1.0,
+      "total_billed_usd": 0.00297,
+      "effective_cost_per_1k_valid_usd": 0.99,
+      "p50_latency_ms": 3190.0736670941114,
+      "p95_latency_ms": 5998.203341523185,
+      "avg_clean_text_chars": 1617.3333333333333,
+      "avg_html_to_text_ratio": 0.9844637193002278
+    },
+    {
+      "vendor": "firecrawl",
+      "tier": "tier_3_cloudflare",
+      "profile": "stealth_js",
+      "total_attempts": 3,
+      "valid_count": 2,
+      "http_200_rate": 0.6666666666666666,
+      "valid_success_rate": 0.6666666666666666,
+      "fake_200_rate": 0.0,
+      "billable_failure_rate": 0.3333333333333333,
+      "avg_credits_per_attempt": 1.0,
+      "total_billed_usd": 0.00297,
+      "effective_cost_per_1k_valid_usd": 1.485,
+      "p50_latency_ms": 8543.8128747046,
+      "p95_latency_ms": 19124.10941272974,
+      "avg_clean_text_chars": 28743.0,
+      "avg_html_to_text_ratio": 0.932317555265747
+    },
+    {
+      "vendor": "firecrawl",
+      "tier": "tier_4_ecommerce",
+      "profile": "stealth_js",
+      "total_attempts": 3,
+      "valid_count": 2,
+      "http_200_rate": 1.0,
+      "valid_success_rate": 0.6666666666666666,
+      "fake_200_rate": 0.3333333333333333,
+      "billable_failure_rate": 0.3333333333333333,
+      "avg_credits_per_attempt": 1.0,
+      "total_billed_usd": 0.00297,
+      "effective_cost_per_1k_valid_usd": 1.485,
+      "p50_latency_ms": 5380.329666193575,
+      "p95_latency_ms": 16074.348066933451,
+      "avg_clean_text_chars": 56380.0,
+      "avg_html_to_text_ratio": 0.9654883038189219
+    },
+    {
+      "vendor": "scraperapi",
+      "tier": "tier_1_static",
+      "profile": "basic",
+      "total_attempts": 3,
+      "valid_count": 3,
+      "http_200_rate": 1.0,
+      "valid_success_rate": 1.0,
+      "fake_200_rate": 0.0,
+      "billable_failure_rate": 0.0,
+      "avg_credits_per_attempt": 4.0,
+      "total_billed_usd": 0.0011960400000000002,
+      "effective_cost_per_1k_valid_usd": 0.39868000000000003,
+      "p50_latency_ms": 2839.371125213802,
+      "p95_latency_ms": 4576.923237973824,
+      "avg_clean_text_chars": 27512.666666666668,
+      "avg_html_to_text_ratio": 0.1549971513349351
+    },
+    {
+      "vendor": "scraperapi",
+      "tier": "tier_2_js_spa",
+      "profile": "js_render",
+      "total_attempts": 3,
+      "valid_count": 3,
+      "http_200_rate": 1.0,
+      "valid_success_rate": 1.0,
+      "fake_200_rate": 0.0,
+      "billable_failure_rate": 0.0,
+      "avg_credits_per_attempt": 10.0,
+      "total_billed_usd": 0.0029901000000000003,
+      "effective_cost_per_1k_valid_usd": 0.9967000000000001,
+      "p50_latency_ms": 16454.72712488845,
+      "p95_latency_ms": 39034.613187843934,
+      "avg_clean_text_chars": 1548.6666666666667,
+      "avg_html_to_text_ratio": 0.026968174792222604
+    },
+    {
+      "vendor": "scraperapi",
+      "tier": "tier_3_cloudflare",
+      "profile": "stealth_js",
+      "total_attempts": 3,
+      "valid_count": 2,
+      "http_200_rate": 0.6666666666666666,
+      "valid_success_rate": 0.6666666666666666,
+      "fake_200_rate": 0.0,
+      "billable_failure_rate": 0.3333333333333333,
+      "avg_credits_per_attempt": 30.0,
+      "total_billed_usd": 0.0089703,
+      "effective_cost_per_1k_valid_usd": 4.48515,
+      "p50_latency_ms": 44964.01799982414,
+      "p95_latency_ms": 55285.17337446101,
+      "avg_clean_text_chars": 14703.0,
+      "avg_html_to_text_ratio": 0.017061553023821306
+    },
+    {
+      "vendor": "scraperapi",
+      "tier": "tier_4_ecommerce",
+      "profile": "stealth_js",
+      "total_attempts": 3,
+      "valid_count": 2,
+      "http_200_rate": 0.6666666666666666,
+      "valid_success_rate": 0.6666666666666666,
+      "fake_200_rate": 0.0,
+      "billable_failure_rate": 0.0,
+      "avg_credits_per_attempt": 22.5,
+      "total_billed_usd": 0.00448515,
+      "effective_cost_per_1k_valid_usd": 2.242575,
+      "p50_latency_ms": 51373.1692917645,
+      "p95_latency_ms": 55829.11999169737,
+      "avg_clean_text_chars": 6411.5,
+      "avg_html_to_text_ratio": 0.01450970317537398
+    },
+    {
+      "vendor": "zenrows",
+      "tier": "tier_1_static",
+      "profile": "basic",
+      "total_attempts": 3,
+      "valid_count": 3,
+      "http_200_rate": 1.0,
+      "valid_success_rate": 1.0,
+      "fake_200_rate": 0.0,
+      "billable_failure_rate": 0.0,
+      "avg_credits_per_attempt": 1.0,
+      "total_billed_usd": 0.00041850000000000004,
+      "effective_cost_per_1k_valid_usd": 0.1395,
+      "p50_latency_ms": 4584.04791681096,
+      "p95_latency_ms": 6841.971741849557,
+      "avg_clean_text_chars": 27512.666666666668,
+      "avg_html_to_text_ratio": 0.1550001832191457
+    },
+    {
+      "vendor": "zenrows",
+      "tier": "tier_2_js_spa",
+      "profile": "js_render",
+      "total_attempts": 3,
+      "valid_count": 3,
+      "http_200_rate": 1.0,
+      "valid_success_rate": 1.0,
+      "fake_200_rate": 0.0,
+      "billable_failure_rate": 0.0,
+      "avg_credits_per_attempt": 5.0,
+      "total_billed_usd": 0.0020924999999999997,
+      "effective_cost_per_1k_valid_usd": 0.6974999999999999,
+      "p50_latency_ms": 5288.50920824334,
+      "p95_latency_ms": 5293.020908022299,
+      "avg_clean_text_chars": 1381.0,
+      "avg_html_to_text_ratio": 0.02827506599221898
+    },
+    {
+      "vendor": "zenrows",
+      "tier": "tier_3_cloudflare",
+      "profile": "stealth_js",
+      "total_attempts": 3,
+      "valid_count": 1,
+      "http_200_rate": 0.3333333333333333,
+      "valid_success_rate": 0.3333333333333333,
+      "fake_200_rate": 0.0,
+      "billable_failure_rate": 0.3333333333333333,
+      "avg_credits_per_attempt": 25.0,
+      "total_billed_usd": 0.006975,
+      "effective_cost_per_1k_valid_usd": 6.9750000000000005,
+      "p50_latency_ms": 14902.225750032812,
+      "p95_latency_ms": 56697.37412473186,
+      "avg_clean_text_chars": 11839.0,
+      "avg_html_to_text_ratio": 0.01057610705639578
+    },
+    {
+      "vendor": "zenrows",
+      "tier": "tier_4_ecommerce",
+      "profile": "stealth_js",
+      "total_attempts": 3,
+      "valid_count": 3,
+      "http_200_rate": 1.0,
+      "valid_success_rate": 1.0,
+      "fake_200_rate": 0.0,
+      "billable_failure_rate": 0.0,
+      "avg_credits_per_attempt": 25.0,
+      "total_billed_usd": 0.0104625,
+      "effective_cost_per_1k_valid_usd": 3.4875,
+      "p50_latency_ms": 12569.274291861802,
+      "p95_latency_ms": 27067.474941909313,
+      "avg_clean_text_chars": 10902.0,
+      "avg_html_to_text_ratio": 0.012561673239040526
+    }
+  ]
+}

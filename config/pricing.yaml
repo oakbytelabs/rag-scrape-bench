@@ -1,0 +1,27 @@
+# Public-plan anchors used to convert vendor credits -> USD.
+# Anchored to the mid-tier production plan closest to $100-$300/month.
+# bills_on_status: target HTTP statuses that are assumed to still be billed
+# (used only to flag `is_billable_failure`; actual cost always comes from
+# the real billing header / run metadata). Verify against vendor docs before publishing.
+pricing_snapshot_date: "2026-12-17"
+vendors:
+  scraperapi:
+    reference_plan: "Business ($299 / 3,000,000 credits)"
+    usd_per_credit: 0.00009967
+    billing_unit: credit
+    bills_on_status: [404, 410]
+  zenrows:
+    reference_plan: "Growth ($279 / 2,000,000 credits)"
+    usd_per_credit: 0.0001395
+    billing_unit: credit
+    bills_on_status: [403, 404, 410]
+  firecrawl:
+    reference_plan: "Standard ($99 / 100,000 credits)"
+    usd_per_credit: 0.00099
+    billing_unit: credit
+    bills_on_status: [403, 404, 410]
+  apify:
+    reference_plan: "Starter ($19+ Pay-as-you-go / $0.30 per CU)"
+    usd_per_credit: 1
+    billing_unit: usd
+    bills_on_status: [403, 404]

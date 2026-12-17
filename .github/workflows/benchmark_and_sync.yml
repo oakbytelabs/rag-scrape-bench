@@ -1,0 +1,75 @@
+name: Benchmark (optional Hugging Face sync)
+
+on:
+  workflow_dispatch:
+    inputs:
+      tier:
+        description: "Target tier (all | tier_1_static | tier_2_js_spa | tier_3_cloudflare | tier_4_ecommerce)"
+        required: false
+        default: "all"
+      mock:
+        description: "Use zero-cost mock vendors (no API calls, no HF sync, no commit)"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "0 2 1 * *"
+
+permissions:
+  contents: write
+
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install
+        run: pip install -e ".[dev]"
+
+      - name: Unit tests
+        run: pytest -q
+
+      - name: Run benchmark
+        env:
+          SCRAPERAPI_KEY: ${{ secrets.SCRAPERAPI_KEY }}
+          ZENROWS_API_KEY: ${{ secrets.ZENROWS_API_KEY }}
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: |
+          python main.py run --tier "${{ inputs.tier || 'all' }}" ${{ inputs.mock && '--mock' || '' }}
+          python main.py report
+          python main.py export-hf
+
+      - name: Keep artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: benchmark-data
+          path: |
+            data/raw_runs.jsonl
+            data/benchmarks.json
+            data/hf_export/
+
+      - name: Commit results
+        if: ${{ inputs.mock != true }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/benchmarks.json data/hf_export
+          git diff --cached --quiet || git commit -m "chore(data): benchmark run $(date -u +%F)"
+          git push
+
+      - name: Sync benchmark dataset to Hugging Face Hub (optional)
+        if: ${{ inputs.mock != true && vars.HF_DATASET_REPO != '' }}
+        uses: huggingface/hub-sync@v0.3.0
+        with:
+          github_repo_id: ${{ github.repository }}
+          huggingface_repo_id: ${{ vars.HF_DATASET_REPO }}
+          hf_token: ${{ secrets.HF_TOKEN }}
+          repo_type: dataset
+          subdirectory: data/hf_export
