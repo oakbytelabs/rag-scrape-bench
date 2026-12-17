@@ -8,6 +8,8 @@ response, throws away fake successes, and reports one comparable number:
 
 Full design: [SPEC_RAG_SCRAPE_BENCH.md](SPEC_RAG_SCRAPE_BENCH.md).
 
+Live results and the effective-bill calculator: <https://scrape-bench-site.oakbytelabs.workers.dev> (source: [scrape-bench-site](https://github.com/oakbytelabs/scrape-bench-site)).
+
 ## Quick start
 
 ```bash
@@ -42,7 +44,7 @@ Mock records are tagged `is_mock` and flagged in `benchmarks.json` and the Datas
 | `data/benchmarks.json` | aggregated metrics for the Astro calculator site |
 | `data/hf_export/` | *(optional)* Hugging Face-ready `benchmarks.parquet`, `summary.csv`, Dataset Card `README.md`; useful as plain CSV/Parquet even if you never publish to HF |
 
-Set `RSB_DATA_DIR` to write somewhere else; set `SITE_URL` to fill the calculator link in the Dataset Card.
+Set `RSB_DATA_DIR` to write somewhere else; set `SITE_URL` to override the calculator link in the Dataset Card (default: https://scrape-bench-site.oakbytelabs.workers.dev).
 
 ## First real run: 2026-12-17 (48 requests, 4 vendors x 12 targets)
 

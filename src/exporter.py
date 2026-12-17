@@ -18,7 +18,7 @@ from src.metrics import (
 )
 from src.models import GroupMetrics, Pricing, RunRecord
 
-SITE_URL_PLACEHOLDER = "https://YOUR_SITE_URL"
+DEFAULT_SITE_URL = "https://scrape-bench-site.oakbytelabs.workers.dev"
 FINDINGS_PATH = Path(__file__).resolve().parent.parent / "config" / "findings.md"
 
 
@@ -77,7 +77,7 @@ def render_dataset_card(
     groups: list[GroupMetrics],
     pricing: Pricing,
     source: str,
-    site_url: str = SITE_URL_PLACEHOLDER,
+    site_url: str = DEFAULT_SITE_URL,
 ) -> str:
     findings = ""
     if FINDINGS_PATH.exists() and not any(r.is_mock for r in records):
@@ -172,7 +172,7 @@ def export_hf(records: list[RunRecord], pricing: Pricing, out_dir: Path, source:
     }
     write_parquet(records, pricing, paths["parquet"])
     write_summary_csv(groups, paths["csv"])
-    site_url = os.environ.get("SITE_URL") or SITE_URL_PLACEHOLDER
+    site_url = os.environ.get("SITE_URL") or DEFAULT_SITE_URL
     paths["readme"].write_text(
         render_dataset_card(records, groups, pricing, source, site_url), encoding="utf-8"
     )

@@ -27,7 +27,7 @@ content was validated deterministically. `summary.csv` holds the aggregated metr
 
 - Pricing snapshot date: **2026-12-17**
 - Records: **48** (source: `real`)
-- [Interactive Monthly Bill Calculator](https://YOUR_SITE_URL)
+- [Interactive Monthly Bill Calculator](https://scrape-bench-site.oakbytelabs.workers.dev)
 
 ## Headline results
 

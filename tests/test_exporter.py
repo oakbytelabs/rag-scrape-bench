@@ -32,7 +32,7 @@ def test_end_to_end_mock_pipeline(tmp_path, monkeypatch):
     assert "body_excerpt" not in table.column_names
     assert (hf / "summary.csv").read_text().startswith("vendor,tier,profile")
     card = (hf / "README.md").read_text()
-    assert card.startswith("---\n") and "SITE_URL" in card and "synthetic mock data" in card
+    assert card.startswith("---\n") and "https://scrape-bench-site.oakbytelabs.workers.dev" in card and "synthetic mock data" in card
 
 
 def test_mock_run_exercises_fake_200_and_billed_failures(tmp_path, monkeypatch):
