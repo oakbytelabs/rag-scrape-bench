@@ -8,7 +8,7 @@ response, throws away fake successes, and reports one comparable number:
 
 Full design: [SPEC_RAG_SCRAPE_BENCH.md](SPEC_RAG_SCRAPE_BENCH.md).
 
-Live results and the effective-bill calculator: <https://scrape-bench-site.oakbytelabs.workers.dev> (source: [scrape-bench-site](https://github.com/oakbytelabs/scrape-bench-site)).
+Explore the results and estimate your own monthly bill with the live effective-bill calculator: <https://scrape-bench-site.oakbytelabs.workers.dev>.
 
 ## Quick start
 
